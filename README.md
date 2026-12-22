@@ -2,6 +2,10 @@
 
 ### RAN & 5G NR Optimization | AI & GenAI Enthusiast | Cloud & DevOps Explorer
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=700&color=36BCF7&center=true&vCenter=true&width=900&lines=Exploring+RAN+%26+5G+NR+Optimization;Building+with+Python+%26+Generative+AI;Learning+AWS%2C+Azure+%26+Cloud+Engineering;Practicing+Docker%2C+Kubernetes+%26+DevOps;Learn.+Build.+Collaborate.+Grow." alt="Animated typing banner" />
+</p>
+
 I enjoy exploring how **telecom networks, automation, and emerging AI technologies** can work together to solve real-world problems. I'm continuously learning, experimenting, and turning ideas into practical projects.
 
 I'm always excited to **learn, build, collaborate, and grow** with people who enjoy creating useful technology.
