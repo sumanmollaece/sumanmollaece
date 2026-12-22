@@ -33,10 +33,8 @@ I'm always excited to **learn, build, collaborate, and grow** with people who en
 
 Here are some repositories where I document my learning and build practical projects:
 
-- [Technical Learning Master Notes](https://github.com/sumanmollaece/technical-learning-master-notes) — structured notes and learning resources.
 - [Python Tutorial Basic](https://github.com/sumanmollaece/Python-Tutorial-Basic) — Python fundamentals and practice.
 - [Cloud AWS Azure GCP Fundamental](https://github.com/sumanmollaece/Cloud_AWS_AZure_GCP_fundamental) — cloud learning resources.
-- [AI Skills](https://github.com/sumanmollaece/AI-skills) — AI-related exploration and resources.
 - [MERN Docker Compose](https://github.com/sumanmollaece/MERN-docker-compose) — application and containerization practice.
 
 ## 🤝 Let's Connect & Build
