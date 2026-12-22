@@ -1,14 +1,17 @@
 # Hi, I'm Suman Molla 👋
 
-### RAN & 5G NR Optimization | AI & GenAI Enthusiast | Cloud & DevOps Explorer
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=700&color=36BCF7&center=true&vCenter=true&width=900&lines=Exploring+RAN+%26+5G+NR+Optimization;Building+with+Python+%26+Generative+AI;Learning+AWS%2C+Azure+%26+Cloud+Engineering;Practicing+Docker%2C+Kubernetes+%26+DevOps;Learn.+Build.+Collaborate.+Grow." alt="Animated typing banner" />
-</p>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=2196F3&center=true&vCenter=true&width=700&lines=RAN+%26+5G+NR+Optimization;AI+%26+GenAI+Enthusiast;Cloud+%26+DevOps+Explorer;Learn.+Build.+Collaborate." alt="Animated typing banner" />
 
-I enjoy exploring how **telecom networks, automation, and emerging AI technologies** can work together to solve real-world problems. I'm continuously learning, experimenting, and turning ideas into practical projects.
+</div>
 
-I'm always excited to **learn, build, collaborate, and grow** with people who enjoy creating useful technology.
+## About Me
+
+**RAN & 5G NR | AI & GenAI | Cloud & DevOps**
+
+I enjoy exploring technology, building practical solutions, and collaborating with people who love to learn and create.
+
 
 ---
 
