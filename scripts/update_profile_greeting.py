@@ -21,7 +21,7 @@ end = "<!-- TIME_GREETING_END -->"
 
 before, remainder = content.split(start, 1)
 _, after = remainder.split(end, 1)
-updated = before + start + "\\n" + line + "\\n" + end + after
+updated = before + start + "\n" + line + "\n" + end + after
 
 if updated != content:
     readme.write_text(updated, encoding="utf-8")
