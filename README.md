@@ -1,7 +1,7 @@
 # Hi there! I'm Suman Molla 👋 🤝
 
 <!-- TIME_GREETING_START -->
-## Good evening! 👋 Welcome to my GitHub profile.
+## Good evening! 👋
 <!-- TIME_GREETING_END -->
 
 <div align="center">
