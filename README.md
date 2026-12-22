@@ -22,28 +22,6 @@ I enjoy exploring technology, building practical solutions, and collaborating wi
 - **Cloud & DevOps:** Linux, Git, AWS, Azure, Docker, CI/CD, and Kubernetes.
 - **Automation & Problem Solving:** Using scripts and data-driven thinking to simplify repetitive tasks and improve technical workflows.
 
-## 🧰 Technology Stack
-
-**Telecom & Networking**
-
-`LTE` · `5G NR` · `NSA/SA` · `EN-DC` · `RAN KPIs` · `Mobility` · `RCA`
-
-**Programming & AI**
-
-`Python` · `GenAI` · `LLMs` · `RAG` · `Prompt Engineering`
-
-**Cloud & DevOps**
-
-`Linux` · `Git` · `GitHub` · `AWS` · `Azure` · `Docker` · `Kubernetes` · `CI/CD`
-
-## 📚 Learning & Building
-
-Here are some repositories where I document my learning and build practical projects:
-
-- [Python Tutorial Basic](https://github.com/sumanmollaece/Python-Tutorial-Basic) — Python fundamentals and practice.
-- [Cloud AWS Azure GCP Fundamental](https://github.com/sumanmollaece/Cloud_AWS_AZure_GCP_fundamental) — cloud learning resources.
-- [MERN Docker Compose](https://github.com/sumanmollaece/MERN-docker-compose) — application and containerization practice.
-
 ## 🤝 Let's Connect & Build
 
 I'm open to learning from the community, exchanging ideas, contributing to meaningful projects, and collaborating on practical solutions across **telecom, AI, cloud, and DevOps**.
